@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@iconify-json/icons8": "^1.2.1"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0"
+  }
+}
